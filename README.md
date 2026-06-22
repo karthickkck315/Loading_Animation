@@ -1,3 +1,6 @@
+
+
+
 # Premium Loading Animation — SwiftUI
 
 A production-quality loading animation library built entirely in SwiftUI, targeting iOS 18+.  Three distinct styles share a common compositing architecture and are fully configurable.
